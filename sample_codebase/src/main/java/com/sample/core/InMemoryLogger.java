@@ -51,3 +51,6 @@ public class InMemoryLogger {
         return lines;
     }
 }
+    public int getRecordCount() {
+        return records.size();
+    }
