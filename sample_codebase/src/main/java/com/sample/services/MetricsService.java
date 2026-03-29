@@ -45,4 +45,8 @@ public class MetricsService {
         }
         return output;
     }
+
+    public List<String> listCounterNames() {
+        return new ArrayList<>(counters.keySet());
+    }
 }
