@@ -22,4 +22,8 @@ public class Interest {
     public String getDescription() {
         return description;
     }
+
+    public String getDisplayName() {
+        return label + " (" + interestId + ")";
+    }
 }
