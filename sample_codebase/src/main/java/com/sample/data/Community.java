@@ -35,4 +35,8 @@ public class Community {
     public void addMember(String userId) {
         memberIds.add(userId);
     }
+
+    public boolean hasMember(String userId) {
+        return memberIds.contains(userId);
+    }
 }
