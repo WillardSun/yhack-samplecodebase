@@ -55,4 +55,8 @@ public class User {
     public void followPage(String pageId) {
         followedPageIds.add(pageId);
     }
+
+    public boolean followsPage(String pageId) {
+        return followedPageIds.contains(pageId);
+    }
 }
