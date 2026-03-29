@@ -20,4 +20,11 @@ public class JsonSerializer {
         }
         return value.replace("\\", "\\\\").replace("\"", "\\\"");
     }
+
+    public String toJsonOrEmpty(Map<String, String> payload) {
+        if (payload == null || payload.isEmpty()) {
+            return "{}";
+        }
+        return toFlatJson(payload);
+    }
 }
